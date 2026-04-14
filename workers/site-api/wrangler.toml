@@ -1,0 +1,8 @@
+name = "voxlead-site-api"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "voxlead"
+database_id = "83804254-f4ff-4f40-8634-b9d506317a89"
